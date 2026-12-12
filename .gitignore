@@ -14,3 +14,10 @@ dataset/
 # OS files
 .DS_Store
 Thumbs.db
+# Experimental model checkpoints (kept locally)
+models/mobilenetv2_balanced_best.keras
+models/mobilenetv2_best.keras
+models/mobilenetv2_finetuned_best.keras
+
+# Raw Monte Carlo predictions (kept locally)
+results/mc_dropout_all_predictions.npy
