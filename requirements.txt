@@ -1,0 +1,12 @@
+
+streamlit
+torch
+torchvision
+timm
+albumentations
+opencv-python-headless
+numpy
+pandas
+Pillow
+scipy
+scikit-learn

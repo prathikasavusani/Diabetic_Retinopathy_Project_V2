@@ -1,0 +1,2 @@
+evaluated_images,missing_images,accuracy,macro_precision,macro_recall,macro_f1
+550,0,0.8,0.6540979878809493,0.5980610935486874,0.5969073083778966
